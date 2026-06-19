@@ -1,0 +1,22 @@
+# Power BI cache
+*.tmp
+
+# Python
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore docs folder
+docs/Interview_Notes.md
+docs/RESUME_PROJECT_BULLETS.md
+
+# Ignore temporary files
+*.log

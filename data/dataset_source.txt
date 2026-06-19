@@ -1,0 +1,20 @@
+Dataset Name:
+Online Retail II
+
+Domain:
+UK E-commerce Transactions
+
+Time Period:
+December 2009 – December 2011
+
+Records:
+Approximately 500,000 transactions
+
+Source:
+UCI Machine Learning Repository
+
+Dataset Link:
+https://archive.ics.uci.edu/ml/datasets/Online+Retail+II
+
+Description:
+Contains transactional data for a UK-based online retail company, including invoice details, products, quantities, prices, customers, and countries.
